@@ -1,1 +1,1 @@
-[[https://stagarescu.com/blog/drain.html]]
+https://stagarescu.com/blog/drain.html
